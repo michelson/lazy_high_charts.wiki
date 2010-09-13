@@ -1,4 +1,4 @@
-h2. "example for pie":http://www.highcharts.com/demo/?example=pie-basic&theme=default
+h2. "example for stacked column":http://www.highcharts.com/demo/?example=column-stacked&theme=default
 
 h3. view
 <pre>
