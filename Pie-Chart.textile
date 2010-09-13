@@ -1,4 +1,13 @@
- <pre>  
+h2. example for http://www.highcharts.com/demo/?example=pie-basic&theme=default
+ view
+  <pre>
+     <% high_chart("my_id4", @chart) do |c| %>
+      <%= "options.tooltip.formatter = function() {return '<b> YUPI!! '+ this.point.name +'</b>: '+ this.y +' %';}"  %>
+      <%= "options.plotOptions.pie.dataLabels.formatter = function() { if (this.y > 5) return this.point.name; }"  %>
+     <% end %>
+   </pre>
+ controller:
+<pre>  
 @chart = HighChart.new('pie') do |f|
       f.chart({:defaultSeriesType=>"pie" , :margin=> [50, 200, 60, 170]} )
       series = {
@@ -21,7 +30,6 @@
       f.series(series)
       f.options[:title][:text] = "THA PIE"
       f.legend(:layout=> 'vertical',:style=> {:left=> 'auto', :bottom=> 'auto',:right=> '50px',:top=> '100px'}) 
-      
       f.plot_options(:pie=>{
         :allowPointSelect=>true, 
         :cursor=>"pointer" , 
