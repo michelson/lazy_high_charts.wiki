@@ -1,12 +1,15 @@
-h2. example for http://www.highcharts.com/demo/?example=pie-basic&theme=default
+h2. "example for pie":http://www.highcharts.com/demo/?example=pie-basic&theme=default
+
 h3. view
-  <pre>
+<pre>
      <% high_chart("my_id4", @chart) do |c| %>
       <%= "options.tooltip.formatter = function() {return '<b> YUPI!! '+ this.point.name +'</b>: '+ this.y +' %';}"  %>
       <%= "options.plotOptions.pie.dataLabels.formatter = function() { if (this.y > 5) return this.point.name; }"  %>
      <% end %>
-   </pre>
+</pre>
+
 h3. controller:
+
 <pre>  
 @chart = HighChart.new('pie') do |f|
       f.chart({:defaultSeriesType=>"pie" , :margin=> [50, 200, 60, 170]} )
