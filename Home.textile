@@ -1,1 +1,8 @@
 Welcome to the lazy_high_charts wiki!
+
+
+h2. Examples
+* [[Combination Chart]]
+* [[Multiple Axes]]
+* [[Pie Chart]]
+* [[Stacked Columns]]
