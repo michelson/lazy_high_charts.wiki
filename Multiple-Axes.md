@@ -1,4 +1,5 @@
 If you are trying to figure out how to use multiple axes, [[like this Highcharts example|http://www.highcharts.com/demo/?example=combo-multi-axes&theme=default]], the trick is to set your yAxes as an Array with all the options you need. Like so:
+
 Controller:
 ```ruby
   @h = HighChart.new('graph') do |f|
