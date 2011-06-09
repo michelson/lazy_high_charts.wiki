@@ -6,3 +6,4 @@ h2. Examples
 * [[Multiple Axes]]
 * [[Pie Chart]]
 * [[Stacked Columns]]
+* [[Clickable bar chart]]
