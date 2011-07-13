@@ -8,7 +8,7 @@ h3. view
 h3. controller:
 
 <pre>  
-    @h = HighChart.new('graph') do |f|
+    @chart = HighChart.new('graph') do |f|
       f.title({ :text=>"Combination chart"})
       f.options[:x_axis][:categories] = ['Apples', 'Oranges', 'Pears', 'Bananas', 'Plums']
       f.labels(:items=>[:html=>"Total fruit consumption", :style=>{:left=>"40px", :top=>"8px", :color=>"black"} ])      
