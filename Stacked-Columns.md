@@ -1,11 +1,14 @@
-h2. "example for stacked column":http://www.highcharts.com/demo/?example=column-stacked&theme=default
+# example for stacked column
 
-h3. view
-<pre>
+http://www.highcharts.com/demo/?example=column-stacked&theme=default
+
+## view
+
+```erb
     <%= high_chart("my_bar_div", @bar) %>
-</pre>
+```
 
-h3. controller:
+## controller
 
 ```ruby
    @bar = HighChart.new('column') do |f|
