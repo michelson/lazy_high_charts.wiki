@@ -1,14 +1,14 @@
-# example for stacked column
+## Example for stacked column
 
 http://www.highcharts.com/demo/?example=column-stacked&theme=default
 
-## view
+### View
 
 ```erb
     <%= high_chart("my_bar_div", @bar) %>
 ```
 
-## controller
+### Controller
 
 ```ruby
    @bar = HighChart.new('column') do |f|
