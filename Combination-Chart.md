@@ -1,13 +1,15 @@
-h2. "example for Combination Chart":http://www.highcharts.com/demo/?example=combo&theme=default
+## Example for Combination Chart
 
-h3. view
-<pre>
+http://www.highcharts.com/demo/?example=combo&theme=default
+
+### view
+```erb
      <%= high_chart("my_id4", @chart)  %>
-</pre>
+```
 
-h3. controller:
+### controller
 
-<pre>  
+```ruby
     @chart = HighChart.new('graph') do |f|
       f.title({ :text=>"Combination chart"})
       f.options[:x_axis][:categories] = ['Apples', 'Oranges', 'Pears', 'Bananas', 'Plums']
@@ -25,4 +27,4 @@ h3. controller:
         ],
         :center=> [100, 80], :size=> 100, :showInLegend=> false)
     end
-</pre>
+```
