@@ -7,7 +7,7 @@ h3. view
 
 h3. controller:
 
-<pre>  
+```ruby
    @bar = HighChart.new('column') do |f|
       f.series(:name=>'John',:data=> [3, 20, 3, 5, 4, 10, 12 ])
       f.series(:name=>'Jane',:data=>[1, 3, 4, 3, 3, 5, 4,-46] )		
@@ -21,4 +21,4 @@ h3. controller:
       f.options[:chart][:defaultSeriesType] = "column"
       f.plot_options({:column=>{:stacking=>"percent"}})
     end
-</pre>
+```
