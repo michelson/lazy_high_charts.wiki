@@ -18,8 +18,8 @@ This chart creates a bar chart and when the user clicks on any of the bars, they
                         :shadow=>"false"
                         })
                f.options[:chart][:defaultSeriesType] = "column"
-               f.options[:x_axis] = {:plot_bands => "none", :title=>{:text=>"Time"}, :categories => ["1.1.2011", "2.1.2011", "3.1.2011", "4.1.2011", "5.1.2011"]}
-               f.options[:y_axis][:title] = {:text=>"Answers"}
+               f.options[:xAxis] = {:plot_bands => "none", :title=>{:text=>"Time"}, :categories => ["1.1.2011", "2.1.2011", "3.1.2011", "4.1.2011", "5.1.2011"]}
+               f.options[:yAxis][:title] = {:text=>"Answers"}
                f.options[:plot_options][:column] = {:stacking=>'normal', 
                   :cursor => 'pointer',
                   :point => {:events => {:click => js_function}}
