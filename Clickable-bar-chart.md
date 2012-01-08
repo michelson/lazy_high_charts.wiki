@@ -31,4 +31,4 @@ This chart creates a bar chart and when the user clicks on any of the bars, they
     <% high_chart("my_id4", @graph) do |c| %>
       <%= "options.plotOptions.column.point.events.click = function() { location.href='http://www.hotmail.com'; }"  %>
       <%= "options.tooltip.formatter = function() {return this.series.name +': '+ this.y +' Total: '+ this.point.stackTotal;}"  %>
-   <% end %>
+    <% end %>
