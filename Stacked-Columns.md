@@ -25,3 +25,5 @@ http://www.highcharts.com/demo/?example=column-stacked&theme=default
       f.plot_options({:column=>{:stacking=>"percent"}})
     end
 ```
+
+THIS DOES NOT WORK
