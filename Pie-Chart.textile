@@ -1,11 +1,12 @@
 h2. "example for pie":http://www.highcharts.com/demo/?example=pie-basic&theme=default
 
-h3. view
+h3. view:
+
 <pre>
-     <% high_chart("my_id4", @chart) do |c| %>
-      <%= "options.tooltip.formatter = function() {return '<b> YUPI!! '+ this.point.name +'</b>: '+ this.y +' %';}"  %>
-      <%= "options.plotOptions.pie.dataLabels.formatter = function() { if (this.y > 5) return this.point.name; }"  %>
-     <% end %>
+      <%= high_chart("my_id4", @chart) do |c| %>
+          <%= "options.tooltip.formatter = function() {return '<b> YUPI!! '+ this.point.name +'</b>: '+ this.y +' %';}"  %>
+          <%= "options.plotOptions.pie.dataLabels.formatter = function() { if (this.y > 5) return this.point.name; }"  %>
+      <% end %>
 </pre>
 
 h3. controller:
