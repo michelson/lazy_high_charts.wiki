@@ -3,7 +3,7 @@ This chart creates a bar chart and when the user clicks on any of the bars, they
 
 ##Controller##
 
-          @graph = HighChart.new('column') do |f|
+          @graph = LazyHighCharts::HighChart.new('column') do |f|
                f.series(:name=>'Correct',:data=> [1, 2, 3, 4, 5])
                f.series(:name=>'Incorrect',:data=> [10, 2, 3, 1, 4] )		
                f.title({ :text=>"clickable bar chart"})
