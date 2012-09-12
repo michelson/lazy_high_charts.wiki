@@ -11,7 +11,7 @@ http://www.highcharts.com/demo/?example=column-stacked&theme=default
 ### Controller
 
 ```ruby
-   @bar = HighChart.new('column') do |f|
+   @bar = LazyHighCharts::HighChart.new('column') do |f|
       f.series(:name=>'John',:data=> [3, 20, 3, 5, 4, 10, 12 ])
       f.series(:name=>'Jane',:data=>[1, 3, 4, 3, 3, 5, 4,-46] )		
       f.title({ :text=>"example test title from controller"})
@@ -26,4 +26,3 @@ http://www.highcharts.com/demo/?example=column-stacked&theme=default
     end
 ```
 
-THIS DOES NOT WORK
