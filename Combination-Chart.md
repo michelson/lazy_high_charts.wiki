@@ -10,7 +10,7 @@ http://www.highcharts.com/demo/?example=combo&theme=default
 ### controller
 
 ```ruby
-    @chart = HighChart.new('graph') do |f|
+    @chart = LazyHighCharts::HighChart.new('graph') do |f|
       f.title({ :text=>"Combination chart"})
       f.options[:xAxis][:categories] = ['Apples', 'Oranges', 'Pears', 'Bananas', 'Plums']
       f.labels(:items=>[:html=>"Total fruit consumption", :style=>{:left=>"40px", :top=>"8px", :color=>"black"} ])      
