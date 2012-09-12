@@ -12,7 +12,7 @@ h3. view:
 h3. controller:
 
 <pre>  
-@chart = HighChart.new('pie') do |f|
+@chart = LazyHighCharts::HighChart.new('pie') do |f|
       f.chart({:defaultSeriesType=>"pie" , :margin=> [50, 200, 60, 170]} )
       series = {
                :type=> 'pie',
