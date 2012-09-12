@@ -1,6 +1,8 @@
 ##Purpose##
 This chart creates a bar chart and when the user clicks on any of the bars, they are redirected to another site. Obiviously, the JS function could do anything and could treat each bar differently.
 
+# Warning: the controller returns an error stating js_function is undefined.
+
 ##Controller##
 
           @graph = LazyHighCharts::HighChart.new('column') do |f|
