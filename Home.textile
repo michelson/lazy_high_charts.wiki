@@ -7,3 +7,4 @@ h2. Examples
 * [[Pie Chart]]
 * [[Stacked Columns]]
 * [[Clickable bar chart]]
+* [[Using HighStock]]
