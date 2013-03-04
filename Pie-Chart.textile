@@ -39,7 +39,7 @@ h3. controller:
         :cursor=>"pointer" , 
         :dataLabels=>{
           :enabled=>true,
-          :color=>"white",
+          :color=>"black",
           :style=>{
             :font=>"13px Trebuchet MS, Verdana, sans-serif"
           }
