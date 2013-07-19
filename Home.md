@@ -1,7 +1,10 @@
-Welcome to the lazy_high_charts wiki!
+# Lazy highcharts UserGuide
 
+## Installation
 
-h2. Examples
+## Configuration
+
+## Examples
 * [[Combination Chart]]
 * [[Multiple Axes]]
 * [[Pie Chart]]
