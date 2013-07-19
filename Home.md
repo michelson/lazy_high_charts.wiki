@@ -1,4 +1,4 @@
-# Lazy highcharts UserGuide
+# lazy_high_charts gem User Guide
 
 ## Installation
 
