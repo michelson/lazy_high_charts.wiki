@@ -15,6 +15,20 @@ to install the lazy_high_charts gem.
 
 ## Configuration
 
+highcharts js files location:
+vendor/assets/javascripts/highcharts/highcharts.js
+vendor/assets/javascripts/highcharts/highcharts-more.js
+vendor/assets/javascripts/highcharts/modules/exporting.js
+vendor/assets/javascripts/highcharts/adapters/mootools-adapter.js
+vendor/assets/javascripts/highcharts/adapters/prototype-adapter.js
+
+highstock js files location:
+vendor/assets/javascripts/highcharts/stock/highstock.js
+vendor/assets/javascripts/highcharts/stock/highcharts-more.js
+vendor/assets/javascripts/highcharts/stock/modules/exporting.js
+vendor/assets/javascripts/highcharts/stock/adapters/mootools-adapter.js
+vendor/assets/javascripts/highcharts/stock/adapters/prototype-adapter.js
+
 ## Examples
 * [[Combination Chart]]
 * [[Multiple Axes]]
