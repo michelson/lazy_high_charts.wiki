@@ -1,5 +1,8 @@
 # User Guide for lazy_high_charts gem 
 
+## Demo Project && site 
+https://github.com/xiaods/highcharts-bootstrap
+
 ## Installation
 
 To install it, you just need to add it to your Gemfile:
