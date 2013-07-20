@@ -14,7 +14,12 @@ bundle install
 to install the lazy_high_charts gem.
 
 ## Configuration
-
+in your app/assets/application.js
+```javascript
+//= require highcharts/highcharts                                                           
+//= require highcharts/highcharts-more                                                         
+//= require highcharts/highstock
+```
 highcharts js files location:
 
 * vendor/assets/javascripts/highcharts/highcharts.js
@@ -25,7 +30,7 @@ highcharts js files location:
 
 highstock js files location:
 
-* vendor/assets/javascripts/highcharts/stock/highstock.js
+* vendor/assets/javascripts/highcharts/highstock.js
 * vendor/assets/javascripts/highcharts/stock/highcharts-more.js
 * vendor/assets/javascripts/highcharts/stock/modules/exporting.js
 * vendor/assets/javascripts/highcharts/stock/adapters/mootools-adapter.js
