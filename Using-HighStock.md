@@ -14,7 +14,7 @@ I was able to get HighStock working doing the following to my application:
 
 `    <%= javascript_include_tag :highstock %>`
 
-* Then in yout view:
+* Then in your view:
 
 ` <%= high_stock("my_id", @h) %>`
 
