@@ -19,9 +19,9 @@ to install the lazy_high_charts gem.
 ## Configuration
 in your app/assets/application.js
 ```javascript
+//= require highcharts/highstock
 //= require highcharts/highcharts                                                           
 //= require highcharts/highcharts-more                                                         
-//= require highcharts/highstock
 ```
 highcharts js files location:
 
