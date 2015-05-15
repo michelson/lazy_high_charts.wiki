@@ -1,18 +1,12 @@
-**HighStock** is great for timeseries-type graphics, with selectable periods and everything, but it won't work just described in the **README**, at least under my 3.2.11 Rails.
+**HighStock** is great for timeseries-type graphics, with selectable periods and everything, but it won't work 
 
-I was able to get HighStock working doing the following to my application:
+in fact, it's quite easy for Rails4+
 
-* Add to `app/assets/javascript/application.js`:
-
-` //= require highcharts`
-
-` //= require highstock`
-
-* And to `app/views/layouts/application.html.erb`
-
-`    <%= javascript_include_tag :highcharts %>`
-
-`    <%= javascript_include_tag :highstock %>`
+* First change the sequence in the app/assets/javascripts/application.js:
+`//= require highcharts/highstock`                                                                                                                                                                       
+`//= require highcharts/highcharts`                                                          
+`//= require highcharts/highcharts-more`                                                       
+`//= require highcharts/modules/exporting`
 
 * Then in your view:
 
