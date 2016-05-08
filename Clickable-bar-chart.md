@@ -1,7 +1,7 @@
-##Purpose##
+##Purpose
 This chart creates a bar chart and when the user clicks on any of the bars, they are redirected to another site. Obiviously, the JS function could do anything and could treat each bar differently.
 
-##Controller##
+##Controller
 ```ruby
 @graph = LazyHighCharts::HighChart.new('column') do |f|
   f.series(:name=>'Correct',:data=> [1, 2, 3, 4, 5])
@@ -27,7 +27,7 @@ This chart creates a bar chart and when the user clicks on any of the bars, they
 end
 ```
 
-##View##
+##View
 
 ```erb
 <%= high_chart("my_id4", @graph) do |c| %>
