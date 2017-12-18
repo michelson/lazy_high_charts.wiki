@@ -17,7 +17,7 @@ bundle install
 to install the lazy_high_charts gem.
 
 ## Configuration
-in your app/assets/application.js
+in your app/assets/application.js (or to the active_admin.js to use in Active Admin)
 ```javascript
 //= require highcharts/highstock
 //= require highcharts/highcharts                                                           
